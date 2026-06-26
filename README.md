@@ -1,2 +1,3 @@
 # CS250SDLC
- We explored the stages of the Software Development Lifecycle (SDLC) through the lens of developers and testers to examine the characteristics, documentation, and purpose of each stage. 
+I interpret user needs by verifying with other team memebers at Daily Scrum with clear and concise communication.  I would implement them into a program by standardizing the request into the three part user persona. These user stories allow developers to effective break down larger task into smaller managable increments for development.  .  
+  When approaching developing a program , one should remember the Agile principles that embrace change and enable adaptation without sacrificing value.I hope to incorperate Sprint Planning into my future development work.  Being a good team member in s orftware team take dedication to professinalism and self-improvement as the nature of Agile itself is base on continous revisoin.  
